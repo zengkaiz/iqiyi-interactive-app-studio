@@ -1,0 +1,4 @@
+interface:
+  display_name: "爱奇艺互动小应用制作"
+  short_description: "从一句想法制作爱奇艺互动小应用，接入复活并交付上传包及发布素材"
+  default_prompt: "用 $iqiyi-interactive-app-studio 把我的想法做成爱奇艺互动小应用，接入复活并备齐发布材料。"

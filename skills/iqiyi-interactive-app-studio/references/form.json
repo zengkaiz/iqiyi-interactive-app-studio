@@ -1,0 +1,15 @@
+{
+  "categories": {
+    "IP玩法类": ["IP小游戏", "IP趣味测试", "IP工具百科"],
+    "游戏类": ["动作反应", "休闲解压", "益智解谜", "消除合成", "竞技对战", "模拟经营", "剧情互动"],
+    "测试类": ["趣味测试", "自我探索", "知识能力"],
+    "工具知识类": ["实用工具", "创意制作", "知识学习"]
+  },
+  "orientations": ["横向", "竖向"],
+  "extensions": ["html", "js", "css", "webp", "jpeg", "jpg", "png", "svg", "gif", "mp3", "m4a", "wav", "mp4", "woff2", "woff", "json", "txt", "xml"],
+  "cover_sizes": {"portrait": [1158, 1544], "square": [1158, 1158], "landscape": [1920, 1080]},
+  "name_max": 30,
+  "description_max": 20,
+  "zip_max_bytes": 20000000,
+  "cover_max_bytes": 5000000
+}
